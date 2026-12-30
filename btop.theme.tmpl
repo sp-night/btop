@@ -1,0 +1,80 @@
+---
+spn:
+  version: "1.4.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.theme"
+---
+# SP Night — {{ .FlavorLabel }}
+# {{ .FlavorDesc }}
+#
+# Generated from the SP Night palette — do not edit by hand.
+# {{ .Repo }}
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}   (in btop.conf)
+
+theme[main_bg]="{{ .R.ui.bg }}"
+theme[main_fg]="{{ .R.ui.fg }}"
+theme[title]="{{ .R.ui.fg_bright }}"
+theme[hi_fg]="{{ .R.ui.accent }}"
+
+theme[selected_bg]="{{ .R.ui.selection }}"
+theme[selected_fg]="{{ .R.ui.fg_bright }}"
+
+# btop draws the empty part of every graph in inactive_fg too, not only idle text.
+theme[inactive_fg]="{{ .R.ui.fg_muted }}"
+theme[graph_text]="{{ .R.ui.fg_dim }}"
+theme[meter_bg]="{{ .R.ui.border }}"
+theme[proc_misc]="{{ .R.ui.accent_alt }}"
+
+# Four boxes in four colours would say nothing, and would compete with the graphs
+# inside them. The frames are wiring; the colour is left to the data.
+theme[cpu_box]="{{ .R.ui.border }}"
+theme[mem_box]="{{ .R.ui.border }}"
+theme[net_box]="{{ .R.ui.border }}"
+theme[proc_box]="{{ .R.ui.border }}"
+theme[div_line]="{{ .R.ui.border }}"
+
+# Load is the traffic light.
+theme[temp_start]="{{ .R.diagnostic.ok }}"
+theme[temp_mid]="{{ .R.diagnostic.warn }}"
+theme[temp_end]="{{ .R.diagnostic.error }}"
+theme[cpu_start]="{{ .R.diagnostic.ok }}"
+theme[cpu_mid]="{{ .R.diagnostic.warn }}"
+theme[cpu_end]="{{ .R.diagnostic.error }}"
+theme[used_start]="{{ .R.diagnostic.ok }}"
+theme[used_mid]="{{ .R.diagnostic.warn }}"
+theme[used_end]="{{ .R.diagnostic.error }}"
+theme[process_start]="{{ .R.diagnostic.ok }}"
+theme[process_mid]="{{ .R.diagnostic.warn }}"
+theme[process_end]="{{ .R.diagnostic.error }}"
+
+# Free space is the same light reversed: the problem is running out.
+theme[free_start]="{{ .R.diagnostic.error }}"
+theme[free_mid]="{{ .R.diagnostic.warn }}"
+theme[free_end]="{{ .R.diagnostic.ok }}"
+
+# No level of these is good or bad. btop also paints disk activity with
+# `available`, where a reversed light would call a busy disk healthy.
+theme[cached_start]="{{ .R.ansi.cyan }}"
+theme[cached_mid]=""
+theme[cached_end]="{{ .R.ansi.bright_cyan }}"
+theme[available_start]="{{ .R.ansi.blue }}"
+theme[available_mid]=""
+theme[available_end]="{{ .R.ansi.bright_blue }}"
+
+# Traffic is not an error at any speed, so no red here.
+theme[download_start]="{{ .R.ansi.blue }}"
+theme[download_mid]="{{ .R.ansi.cyan }}"
+theme[download_end]="{{ .R.ansi.bright_cyan }}"
+theme[upload_start]="{{ .R.ansi.magenta }}"
+theme[upload_mid]=""
+theme[upload_end]="{{ .R.ansi.bright_magenta }}"
+
+# The banner over the process list: one text colour on three backgrounds.
+theme[proc_pause_bg]="{{ .R.diagnostic.warn }}"
+theme[proc_follow_bg]="{{ .R.ui.accent_alt }}"
+theme[proc_banner_bg]="{{ .R.ui.accent }}"
+theme[proc_banner_fg]="{{ .R.ui.on_accent }}"
+theme[followed_bg]="{{ .R.ui.accent_alt }}"
+theme[followed_fg]="{{ .R.ui.on_accent }}"
