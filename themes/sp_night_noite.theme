@@ -16,10 +16,10 @@ theme[selected_bg]="#272937"
 theme[selected_fg]="#e7ebff"
 
 # btop draws the empty part of every graph in inactive_fg too, not only idle text.
-theme[inactive_fg]="#707380"
-theme[graph_text]="#868999"
+theme[inactive_fg]="#878a97"
+theme[graph_text]="#9fa2b3"
 theme[meter_bg]="#373943"
-theme[proc_misc]="#6e92de"
+theme[proc_misc]="#7a9eea"
 
 # Four boxes in four colours would say nothing, and would compete with the graphs
 # inside them. The frames are wiring; the colour is left to the data.
@@ -32,19 +32,19 @@ theme[div_line]="#373943"
 # Load is the traffic light.
 theme[temp_start]="#89d093"
 theme[temp_mid]="#f5c66b"
-theme[temp_end]="#ea5d5d"
+theme[temp_end]="#ea7a76"
 theme[cpu_start]="#89d093"
 theme[cpu_mid]="#f5c66b"
-theme[cpu_end]="#ea5d5d"
+theme[cpu_end]="#ea7a76"
 theme[used_start]="#89d093"
 theme[used_mid]="#f5c66b"
-theme[used_end]="#ea5d5d"
+theme[used_end]="#ea7a76"
 theme[process_start]="#89d093"
 theme[process_mid]="#f5c66b"
-theme[process_end]="#ea5d5d"
+theme[process_end]="#ea7a76"
 
 # Free space is the same light reversed: the problem is running out.
-theme[free_start]="#ea5d5d"
+theme[free_start]="#ea7a76"
 theme[free_mid]="#f5c66b"
 theme[free_end]="#89d093"
 
@@ -53,22 +53,22 @@ theme[free_end]="#89d093"
 theme[cached_start]="#5dbec4"
 theme[cached_mid]=""
 theme[cached_end]="#71d1d7"
-theme[available_start]="#6e92de"
+theme[available_start]="#7a9eea"
 theme[available_mid]=""
-theme[available_end]="#80a5f2"
+theme[available_end]="#8cb1fe"
 
 # Traffic is not an error at any speed, so no red here.
-theme[download_start]="#6e92de"
+theme[download_start]="#7a9eea"
 theme[download_mid]="#5dbec4"
 theme[download_end]="#71d1d7"
-theme[upload_start]="#b094e2"
+theme[upload_start]="#baa0ea"
 theme[upload_mid]=""
-theme[upload_end]="#c3a7f6"
+theme[upload_end]="#cdb3ff"
 
 # The banner over the process list: one text colour on three backgrounds.
 theme[proc_pause_bg]="#f5c66b"
-theme[proc_follow_bg]="#6e92de"
+theme[proc_follow_bg]="#7a9eea"
 theme[proc_banner_bg]="#f2984a"
 theme[proc_banner_fg]="#0f101a"
-theme[followed_bg]="#6e92de"
+theme[followed_bg]="#7a9eea"
 theme[followed_fg]="#0f101a"
