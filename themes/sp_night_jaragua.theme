@@ -1,0 +1,74 @@
+# SP Night — Pico do Jaraguá
+# A mesma noite, vista do ponto mais alto da cidade. O escuro do noite girado para o verde da mata fechada — e a torre vermelha e branca acesa no topo.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/btop
+#
+# install: ~/.config/btop/themes/sp_night_jaragua.theme
+# enable:  color_theme = "sp_night_jaragua"   (in btop.conf)
+
+theme[main_bg]="#0c100d"
+theme[main_fg]="#d3dad5"
+theme[title]="#e7eee9"
+theme[hi_fg]="#f2984a"
+
+theme[selected_bg]="#202622"
+theme[selected_fg]="#e7eee9"
+
+# btop draws the empty part of every graph in inactive_fg too, not only idle text.
+theme[inactive_fg]="#838784"
+theme[graph_text]="#9ca19d"
+theme[meter_bg]="#323733"
+theme[proc_misc]="#789dea"
+
+# Four boxes in four colours would say nothing, and would compete with the graphs
+# inside them. The frames are wiring; the colour is left to the data.
+theme[cpu_box]="#323733"
+theme[mem_box]="#323733"
+theme[net_box]="#323733"
+theme[proc_box]="#323733"
+theme[div_line]="#323733"
+
+# Load is the traffic light.
+theme[temp_start]="#79d488"
+theme[temp_mid]="#f5c66b"
+theme[temp_end]="#ea7774"
+theme[cpu_start]="#79d488"
+theme[cpu_mid]="#f5c66b"
+theme[cpu_end]="#ea7774"
+theme[used_start]="#79d488"
+theme[used_mid]="#f5c66b"
+theme[used_end]="#ea7774"
+theme[process_start]="#79d488"
+theme[process_mid]="#f5c66b"
+theme[process_end]="#ea7774"
+
+# Free space is the same light reversed: the problem is running out.
+theme[free_start]="#ea7774"
+theme[free_mid]="#f5c66b"
+theme[free_end]="#79d488"
+
+# No level of these is good or bad. btop also paints disk activity with
+# `available`, where a reversed light would call a busy disk healthy.
+theme[cached_start]="#60bfb8"
+theme[cached_mid]=""
+theme[cached_end]="#73d2cb"
+theme[available_start]="#789dea"
+theme[available_mid]=""
+theme[available_end]="#8ab0fe"
+
+# Traffic is not an error at any speed, so no red here.
+theme[download_start]="#789dea"
+theme[download_mid]="#60bfb8"
+theme[download_end]="#73d2cb"
+theme[upload_start]="#b99eea"
+theme[upload_mid]=""
+theme[upload_end]="#ccb0fe"
+
+# The banner over the process list: one text colour on three backgrounds.
+theme[proc_pause_bg]="#f5c66b"
+theme[proc_follow_bg]="#789dea"
+theme[proc_banner_bg]="#f2984a"
+theme[proc_banner_fg]="#050806"
+theme[followed_bg]="#789dea"
+theme[followed_fg]="#050806"

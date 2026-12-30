@@ -1,0 +1,74 @@
+# SP Night — Noite Paulista
+# A cidade às 3h. O escuro azul-violeta do tokyodark, e o poste de sódio queimando quente por cima.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/btop
+#
+# install: ~/.config/btop/themes/sp_night_noite.theme
+# enable:  color_theme = "sp_night_noite"   (in btop.conf)
+
+theme[main_bg]="#151723"
+theme[main_fg]="#d3d7eb"
+theme[title]="#e7ebff"
+theme[hi_fg]="#f2984a"
+
+theme[selected_bg]="#272937"
+theme[selected_fg]="#e7ebff"
+
+# btop draws the empty part of every graph in inactive_fg too, not only idle text.
+theme[inactive_fg]="#878a97"
+theme[graph_text]="#9fa2b3"
+theme[meter_bg]="#373943"
+theme[proc_misc]="#7a9eea"
+
+# Four boxes in four colours would say nothing, and would compete with the graphs
+# inside them. The frames are wiring; the colour is left to the data.
+theme[cpu_box]="#373943"
+theme[mem_box]="#373943"
+theme[net_box]="#373943"
+theme[proc_box]="#373943"
+theme[div_line]="#373943"
+
+# Load is the traffic light.
+theme[temp_start]="#89d093"
+theme[temp_mid]="#f5c66b"
+theme[temp_end]="#ea7a76"
+theme[cpu_start]="#89d093"
+theme[cpu_mid]="#f5c66b"
+theme[cpu_end]="#ea7a76"
+theme[used_start]="#89d093"
+theme[used_mid]="#f5c66b"
+theme[used_end]="#ea7a76"
+theme[process_start]="#89d093"
+theme[process_mid]="#f5c66b"
+theme[process_end]="#ea7a76"
+
+# Free space is the same light reversed: the problem is running out.
+theme[free_start]="#ea7a76"
+theme[free_mid]="#f5c66b"
+theme[free_end]="#89d093"
+
+# No level of these is good or bad. btop also paints disk activity with
+# `available`, where a reversed light would call a busy disk healthy.
+theme[cached_start]="#5dbec4"
+theme[cached_mid]=""
+theme[cached_end]="#71d1d7"
+theme[available_start]="#7a9eea"
+theme[available_mid]=""
+theme[available_end]="#8cb1fe"
+
+# Traffic is not an error at any speed, so no red here.
+theme[download_start]="#7a9eea"
+theme[download_mid]="#5dbec4"
+theme[download_end]="#71d1d7"
+theme[upload_start]="#baa0ea"
+theme[upload_mid]=""
+theme[upload_end]="#cdb3ff"
+
+# The banner over the process list: one text colour on three backgrounds.
+theme[proc_pause_bg]="#f5c66b"
+theme[proc_follow_bg]="#7a9eea"
+theme[proc_banner_bg]="#f2984a"
+theme[proc_banner_fg]="#0f101a"
+theme[followed_bg]="#7a9eea"
+theme[followed_fg]="#0f101a"
