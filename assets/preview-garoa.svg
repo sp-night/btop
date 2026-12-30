@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="462" viewBox="0 0 840 462" role="img" aria-label="Btop themed with SP Night Garoa">
+  <style>.mono { font: 15px ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, monospace; }</style>
+  <rect width="840" height="462" rx="12" fill="#1c1e20"/>
+  <rect x="0.5" y="0.5" width="839" height="461" rx="11.5" fill="none" stroke="#414346"/>
+  <path d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v24H0z" fill="#26282a"/>
+  <line x1="0" y1="36.5" x2="840" y2="36.5" stroke="#414346"/>
+  <text x="14" y="23" class="mono" fill="#e3a068" font-weight="bold">btop</text>
+  <text x="26" y="66" xml:space="preserve" class="mono"><tspan fill="#dae1ea" font-weight="bold"> CPU  </tspan><tspan fill="#9acaa2">■■■■■■■■■</tspan><tspan fill="#e7cb8a">■■■■■■</tspan><tspan fill="#d87676">■■■</tspan><tspan fill="#414346">■■■■</tspan><tspan fill="#d87676">  81%  </tspan><tspan fill="#e7cb8a">62°C</tspan></text>
+  <text x="26" y="92" xml:space="preserve" class="mono"><tspan fill="#c7cdd6"> used </tspan><tspan fill="#9acaa2">■■■■■■■■■</tspan><tspan fill="#e7cb8a">■■</tspan><tspan fill="#414346">■■■■■■■■■■■</tspan><tspan fill="#c7cdd6">  7.4 GiB</tspan></text>
+  <text x="26" y="118" xml:space="preserve" class="mono"><tspan fill="#c7cdd6"> cach </tspan><tspan fill="#77babf">■■■■■■■</tspan><tspan fill="#414346">■■■■■■■■■■■■■■■</tspan><tspan fill="#c7cdd6">  5.1 GiB</tspan></text>
+  <text x="26" y="144" xml:space="preserve" class="mono"><tspan fill="#7993cb"> ▼ </tspan><tspan fill="#c7cdd6">download </tspan><tspan fill="#77babf">⣀⣤⣶⣿⣶⣤⣀</tspan><tspan fill="#8d949f">  4.2 MiB/s   </tspan><tspan fill="#af97d3">▲ </tspan><tspan fill="#c7cdd6">upload </tspan><tspan fill="#c2aae7">⣀⣀⣤⣀</tspan><tspan fill="#8d949f">  310 KiB/s</tspan></text>
+  <text x="26" y="170" xml:space="preserve" class="mono"><tspan fill="#414346"> ─────────────────────────────────────────────────────</tspan></text>
+  <text x="26" y="196" xml:space="preserve" class="mono"><tspan fill="#dae1ea"> Pid    Program       MemB   Cpu%</tspan></text>
+  <text x="26" y="222" xml:space="preserve" class="mono"><tspan fill="#c7cdd6"> 4182   </tspan><tspan fill="#c7cdd6">go            </tspan><tspan fill="#c7cdd6">612M   </tspan><tspan fill="#e7cb8a">48.1</tspan></text>
+  <text x="26" y="248" xml:space="preserve" class="mono"><tspan fill="#c7cdd6"> 1093   </tspan><tspan fill="#c7cdd6">hyprland      </tspan><tspan fill="#c7cdd6">180M   </tspan><tspan fill="#9acaa2"> 3.2</tspan></text>
+  <text x="26" y="274" xml:space="preserve" class="mono"><tspan fill="#767d88">  771   foot           42M    0.0</tspan></text>
+  <rect x="0" y="342" width="840" height="26" fill="#26282a"/>
+  <line x1="0" y1="342.5" x2="840" y2="342.5" stroke="#414346"/>
+  <text x="14" y="360" xml:space="preserve" class="mono"><tspan fill="#e3a068"> f</tspan><tspan fill="#dae1ea">ilter  </tspan><tspan fill="#e3a068">t</tspan><tspan fill="#dae1ea">erminate  </tspan><tspan fill="#e3a068">k</tspan><tspan fill="#dae1ea">ill</tspan></text>
+  <text x="826" y="360" text-anchor="end" xml:space="preserve" class="mono"><tspan fill="#8d949f">3/214 </tspan></text>
+  <text x="26" y="384" class="mono" fill="#767d88" font-size="12">load / traffic</text>
+  <rect x="26.0" y="396" width="93.3" height="26" rx="4" fill="#9acaa2"/>
+  <rect x="125.3" y="396" width="93.3" height="26" rx="4" fill="#e7cb8a"/>
+  <rect x="224.5" y="396" width="93.3" height="26" rx="4" fill="#d87676"/>
+  <rect x="323.8" y="396" width="93.3" height="26" rx="4" fill="#7993cb"/>
+  <rect x="423.0" y="396" width="93.3" height="26" rx="4" fill="#77babf"/>
+  <rect x="522.3" y="396" width="93.3" height="26" rx="4" fill="#8acdd2"/>
+  <rect x="621.5" y="396" width="93.3" height="26" rx="4" fill="#af97d3"/>
+  <rect x="720.8" y="396" width="93.3" height="26" rx="4" fill="#c2aae7"/>
+</svg>
